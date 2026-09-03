@@ -9,4 +9,4 @@ Laboratório prático de desenvolvimento de software assistido por IA.
 
 ## Comandos Principais
 - Executar aplicação: `python src/hello.py`
-- Rodar testes: `pytest`
+- Executar testes: `pytest`
